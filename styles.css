@@ -1,3 +1,32 @@
-*{
+body{
+    font-family: arial,sans-safari;
+   padding: 10px;
+    background-color:rgb(255,255,0);
+}
+in
+input[type="text"], input[type="email"], input[type="tel"]
+textarea{
+
+    width:100%;
+    padding: 7px;
+    width: 80%;
+    font-size: 16px;
+    display:inline-block;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    color:brown
+}
+textarea{
+    resize:vertically;
+    height: 150px;
+}
+label{
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+h1{
     text-align: center;
+    font-weight: normal;
+    color: #333;
 }
